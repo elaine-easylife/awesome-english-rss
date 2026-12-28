@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Awesome English RSS Feeds</title>
+  </head>
+  <body>
+    <outline text="1. 综合新闻与国际时事 (News &amp; World)" title="1. 综合新闻与国际时事 (News &amp; World)">
+      <outline type="rss" text="BBC News - World [B1-B2|摘要]" title="BBC News - World [B1-B2|摘要]" xmlUrl="https://feeds.bbci.co.uk/news/world/rss.xml" htmlUrl="https://www.bbc.com/news/world" />
+      <outline type="rss" text="BBC News - Top Stories [B1-B2|摘要]" title="BBC News - Top Stories [B1-B2|摘要]" xmlUrl="https://feeds.bbci.co.uk/news/rss.xml" htmlUrl="https://www.bbc.com/news" />
+      <outline type="rss" text="The Guardian - World [B2-C1|部分全文]" title="The Guardian - World [B2-C1|部分全文]" xmlUrl="https://www.theguardian.com/world/rss" htmlUrl="https://www.theguardian.com/world" />
+      <outline type="rss" text="The Guardian - International [B2-C1|部分全文]" title="The Guardian - International [B2-C1|部分全文]" xmlUrl="https://www.theguardian.com/international/rss" htmlUrl="https://www.theguardian.com" />
+      <outline type="rss" text="NPR - News [B2|全文]" title="NPR - News [B2|全文]" xmlUrl="https://feeds.npr.org/1001/rss.xml" htmlUrl="https://www.npr.org/sections/news/" />
+      <outline type="rss" text="NPR - World [B2|全文]" title="NPR - World [B2|全文]" xmlUrl="https://feeds.npr.org/1004/rss.xml" htmlUrl="https://www.npr.org/sections/world/" />
+      <outline type="rss" text="New York Times - Home Page [C1|摘要]" title="New York Times - Home Page [C1|摘要]" xmlUrl="https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml" htmlUrl="https://www.nytimes.com" />
+      <outline type="rss" text="New York Times - World [C1|摘要]" title="New York Times - World [C1|摘要]" xmlUrl="https://rss.nytimes.com/services/xml/rss/nyt/World.xml" htmlUrl="https://www.nytimes.com/section/world" />
+      <outline type="rss" text="Al Jazeera English [B2|摘要]" title="Al Jazeera English [B2|摘要]" xmlUrl="https://www.aljazeera.com/xml/rss/all.xml" htmlUrl="https://www.aljazeera.com" />
+      <outline type="rss" text="CBC News - World [B1-B2|摘要]" title="CBC News - World [B1-B2|摘要]" xmlUrl="https://www.cbc.ca/webfeed/rss/rss-world" htmlUrl="https://www.cbc.ca/news/world" />
+      <outline type="rss" text="ABC News (Australia) [B1-B2|摘要]" title="ABC News (Australia) [B1-B2|摘要]" xmlUrl="https://www.abc.net.au/news/feed/2942460/rss.xml" htmlUrl="https://www.abc.net.au/news" />
+      <outline type="rss" text="DW (Deutsche Welle) [B1-B2|摘要]" title="DW (Deutsche Welle) [B1-B2|摘要]" xmlUrl="https://rss.dw.com/rdf/rss-en-top" htmlUrl="https://www.dw.com/en/" />
+      <outline type="rss" text="France 24 - English [B1-B2|摘要]" title="France 24 - English [B1-B2|摘要]" xmlUrl="https://www.france24.com/en/rss" htmlUrl="https://www.france24.com/en/" />
+      <outline type="rss" text="The Japan Times [B2|摘要]" title="The Japan Times [B2|摘要]" xmlUrl="https://www.japantimes.co.jp/feed/" htmlUrl="https://www.japantimes.co.jp" />
+      <outline type="rss" text="South China Morning Post [B2-C1|摘要]" title="South China Morning Post [B2-C1|摘要]" xmlUrl="https://www.scmp.com/rss/91/feed" htmlUrl="https://www.scmp.com" />
+      <outline type="rss" text="PBS NewsHour [B2|摘要]" title="PBS NewsHour [B2|摘要]" xmlUrl="https://www.pbs.org/newshour/feeds/rss/headlines" htmlUrl="https://www.pbs.org/newshour" />
+      <outline type="rss" text="Vox [B2|全文]" title="Vox [B2|全文]" xmlUrl="https://www.vox.com/rss/index.xml" htmlUrl="https://www.vox.com" />
+      <outline type="rss" text="Rest of World [B2-C1|摘要]" title="Rest of World [B2-C1|摘要]" xmlUrl="https://restofworld.org/feed/latest/" htmlUrl="https://restofworld.org" />
+      <outline type="rss" text="The Conversation - Global [B2-C1|全文]" title="The Conversation - Global [B2-C1|全文]" xmlUrl="https://theconversation.com/global/articles.atom" htmlUrl="https://theconversation.com" />
+      <outline type="rss" text="ProPublica [C1|全文]" title="ProPublica [C1|全文]" xmlUrl="https://www.propublica.org/feeds/propublica/main" htmlUrl="https://www.propublica.org" />
+    </outline>
+    <outline text="2. 商业、金融与经济 (Business &amp; Finance)" title="2. 商业、金融与经济 (Business &amp; Finance)">
+      <outline type="rss" text="The Economist - Business [C1-C2|摘要]" title="The Economist - Business [C1-C2|摘要]" xmlUrl="https://www.economist.com/business/rss.xml" htmlUrl="https://www.economist.com/business" />
+      <outline type="rss" text="The Economist - Finance &amp; Economics [C1-C2|摘要]" title="The Economist - Finance &amp; Economics [C1-C2|摘要]" xmlUrl="https://www.economist.com/finance-and-economics/rss.xml" htmlUrl="https://www.economist.com/finance-and-economics" />
+      <outline type="rss" text="Financial Times - Home [C1|摘要]" title="Financial Times - Home [C1|摘要]" xmlUrl="https://www.ft.com/rss/home" htmlUrl="https://www.ft.com" />
+      <outline type="rss" text="Wall Street Journal - World News [C1|摘要]" title="Wall Street Journal - World News [C1|摘要]" xmlUrl="https://feeds.a.dj.com/rss/RSSWorldNews.xml" htmlUrl="https://www.wsj.com" />
+      <outline type="rss" text="Wall Street Journal - Markets [C1|摘要]" title="Wall Street Journal - Markets [C1|摘要]" xmlUrl="https://feeds.a.dj.com/rss/RSSMarketsMain.xml" htmlUrl="https://www.wsj.com/news/markets" />
+      <outline type="rss" text="Bloomberg - Markets [C1|摘要]" title="Bloomberg - Markets [C1|摘要]" xmlUrl="https://feeds.bloomberg.com/markets/news.rss" htmlUrl="https://www.bloomberg.com/markets" />
+      <outline type="rss" text="Bloomberg - Economics [C1|摘要]" title="Bloomberg - Economics [C1|摘要]" xmlUrl="https://feeds.bloomberg.com/economics/news.rss" htmlUrl="https://www.bloomberg.com/economics" />
+      <outline type="rss" text="CNBC - Top News [B2|摘要]" title="CNBC - Top News [B2|摘要]" xmlUrl="https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&amp;id=100003114" htmlUrl="https://www.cnbc.com" />
+      <outline type="rss" text="CNBC - Finance [B2|摘要]" title="CNBC - Finance [B2|摘要]" xmlUrl="https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&amp;id=10000664" htmlUrl="https://www.cnbc.com/finance/" />
+      <outline type="rss" text="BBC News - Business [B1-B2|摘要]" title="BBC News - Business [B1-B2|摘要]" xmlUrl="https://feeds.bbci.co.uk/news/business/rss.xml" htmlUrl="https://www.bbc.com/news/business" />
+      <outline type="rss" text="The Guardian - Business [B2-C1|部分全文]" title="The Guardian - Business [B2-C1|部分全文]" xmlUrl="https://www.theguardian.com/uk/business/rss" htmlUrl="https://www.theguardian.com/uk/business" />
+      <outline type="rss" text="Harvard Business Review [C1|摘要]" title="Harvard Business Review [C1|摘要]" xmlUrl="https://hbr.org/rss/topic/strategy" htmlUrl="https://hbr.org" />
+      <outline type="rss" text="Fortune [B2-C1|摘要]" title="Fortune [B2-C1|摘要]" xmlUrl="https://fortune.com/feed/" htmlUrl="https://fortune.com" />
+      <outline type="rss" text="Fast Company [B2|摘要]" title="Fast Company [B2|摘要]" xmlUrl="https://www.fastcompany.com/latest/rss" htmlUrl="https://www.fastcompany.com" />
+      <outline type="rss" text="Inc.com [B2|摘要]" title="Inc.com [B2|摘要]" xmlUrl="https://www.inc.com/rss/" htmlUrl="https://www.inc.com" />
+      <outline type="rss" text="MarketWatch - Top Stories [B2|摘要]" title="MarketWatch - Top Stories [B2|摘要]" xmlUrl="https://feeds.content.dowjones.io/public/rss/mw_topstories" htmlUrl="https://www.marketwatch.com" />
+      <outline type="rss" text="Paul Graham Essays [B2-C1|摘要]" title="Paul Graham Essays [B2-C1|摘要]" xmlUrl="http://www.aaronsw.com/2002/feeds/pgessays.rss" htmlUrl="https://paulgraham.com/articles.html" />
+      <outline type="rss" text="Stratechery (Ben Thompson) [C1|部分全文]" title="Stratechery (Ben Thompson) [C1|部分全文]" xmlUrl="https://stratechery.com/feed/" htmlUrl="https://stratechery.com" />
+      <outline type="rss" text="Collaborative Fund (Morgan Housel) [B2|全文]" title="Collaborative Fund (Morgan Housel) [B2|全文]" xmlUrl="https://collabfund.com/blog/feed/" htmlUrl="https://collabfund.com/blog/" />
+      <outline type="rss" text="a16z (Andreessen Horowitz) [B2-C1|部分全文]" title="a16z (Andreessen Horowitz) [B2-C1|部分全文]" xmlUrl="https://a16z.com/feed/" htmlUrl="https://a16z.com" />
+      <outline type="rss" text="Freakonomics [B2|摘要]" title="Freakonomics [B2|摘要]" xmlUrl="https://freakonomics.com/feed/" htmlUrl="https://freakonomics.com" />
+      <outline type="rss" text="The Hustle [B2|全文]" title="The Hustle [B2|全文]" xmlUrl="https://thehustle.co/feed/" htmlUrl="https://thehustle.co" />
+    </outline>
+    <outline text="3. 科技资讯与数码 (Technology &amp; Startups)" title="3. 科技资讯与数码 (Technology &amp; Startups)">
+      <outline type="rss" text="TechCrunch [B2|摘要]" title="TechCrunch [B2|摘要]" xmlUrl="https://techcrunch.com/feed/" htmlUrl="https://techcrunch.com" />
+      <outline type="rss" text="The Verge [B2|全文]" title="The Verge [B2|全文]" xmlUrl="https://www.theverge.com/rss/index.xml" htmlUrl="https://www.theverge.com" />
+      <outline type="rss" text="Ars Technica [B2-C1|全文]" title="Ars Technica [B2-C1|全文]" xmlUrl="https://feeds.arstechnica.com/arstechnica/index" htmlUrl="https://arstechnica.com" />
+      <outline type="rss" text="WIRED [B2-C1|摘要]" title="WIRED [B2-C1|摘要]" xmlUrl="https://www.wired.com/feed/rss" htmlUrl="https://www.wired.com" />
+      <outline type="rss" text="MIT Technology Review [C1|摘要]" title="MIT Technology Review [C1|摘要]" xmlUrl="https://www.technologyreview.com/feed/" htmlUrl="https://www.technologyreview.com" />
+      <outline type="rss" text="Hacker News (Frontpage) [B2-C1|链接聚合]" title="Hacker News (Frontpage) [B2-C1|链接聚合]" xmlUrl="https://hnrss.org/frontpage" htmlUrl="https://news.ycombinator.com" />
+      <outline type="rss" text="Hacker News (Best) [B2-C1|链接聚合]" title="Hacker News (Best) [B2-C1|链接聚合]" xmlUrl="https://hnrss.org/best" htmlUrl="https://news.ycombinator.com/best" />
+      <outline type="rss" text="Engadget [B1-B2|摘要]" title="Engadget [B1-B2|摘要]" xmlUrl="https://www.engadget.com/rss.xml" htmlUrl="https://www.engadget.com" />
+      <outline type="rss" text="9to5Mac [B1-B2|全文]" title="9to5Mac [B1-B2|全文]" xmlUrl="https://9to5mac.com/feed/" htmlUrl="https://9to5mac.com" />
+      <outline type="rss" text="Daring Fireball (John Gruber) [B2-C1|全文]" title="Daring Fireball (John Gruber) [B2-C1|全文]" xmlUrl="https://daringfireball.net/feeds/main" htmlUrl="https://daringfireball.net" />
+      <outline type="rss" text="MacRumors [B1-B2|全文]" title="MacRumors [B1-B2|全文]" xmlUrl="https://feeds.macrumors.com/MacRumors-All" htmlUrl="https://www.macrumors.com" />
+      <outline type="rss" text="404 Media [B2|摘要]" title="404 Media [B2|摘要]" xmlUrl="https://www.404media.co/rss/" htmlUrl="https://www.404media.co" />
+      <outline type="rss" text="Slashdot [B2|摘要]" title="Slashdot [B2|摘要]" xmlUrl="https://rss.slashdot.org/Slashdot/slashdotMain" htmlUrl="https://slashdot.org" />
+      <outline type="rss" text="The Register [B2-C1|摘要]" title="The Register [B2-C1|摘要]" xmlUrl="https://www.theregister.com/headlines.atom" htmlUrl="https://www.theregister.com" />
+      <outline type="rss" text="IEEE Spectrum [C1|摘要]" title="IEEE Spectrum [C1|摘要]" xmlUrl="https://spectrum.ieee.org/feeds/feed.rss" htmlUrl="https://spectrum.ieee.org" />
+      <outline type="rss" text="Benedict Evans [C1|全文]" title="Benedict Evans [C1|全文]" xmlUrl="https://www.ben-evans.com/benedictevans?format=rss" htmlUrl="https://www.ben-evans.com" />
+      <outline type="rss" text="Techmeme [B2|链接聚合]" title="Techmeme [B2|链接聚合]" xmlUrl="https://www.techmeme.com/feed.xml" htmlUrl="https://www.techmeme.com" />
+      <outline type="rss" text="BBC News - Technology [B1-B2|摘要]" title="BBC News - Technology [B1-B2|摘要]" xmlUrl="https://feeds.bbci.co.uk/news/technology/rss.xml" htmlUrl="https://www.bbc.com/news/technology" />
+    </outline>
+    <outline text="4. 人工智能与机器学习 (AI &amp; Machine Learning)" title="4. 人工智能与机器学习 (AI &amp; Machine Learning)">
+      <outline type="rss" text="OpenAI News [B2-C1|摘要]" title="OpenAI News [B2-C1|摘要]" xmlUrl="https://openai.com/news/rss.xml" htmlUrl="https://openai.com/news" />
+      <outline type="rss" text="Google DeepMind Blog [C1|摘要]" title="Google DeepMind Blog [C1|摘要]" xmlUrl="https://deepmind.google/blog/rss.xml" htmlUrl="https://deepmind.google/discover/blog/" />
+      <outline type="rss" text="Google AI Blog (The Keyword) [B2|部分全文]" title="Google AI Blog (The Keyword) [B2|部分全文]" xmlUrl="https://blog.google/technology/ai/rss/" htmlUrl="https://blog.google/technology/ai/" />
+      <outline type="rss" text="Hugging Face Blog [B2-C1|摘要]" title="Hugging Face Blog [B2-C1|摘要]" xmlUrl="https://huggingface.co/blog/feed.xml" htmlUrl="https://huggingface.co/blog" />
+      <outline type="rss" text="Simon Willison's Weblog [B2|全文]" title="Simon Willison's Weblog [B2|全文]" xmlUrl="https://simonwillison.net/atom/everything/" htmlUrl="https://simonwillison.net" />
+      <outline type="rss" text="Lilian Weng's Blog (Lil'Log) [C1|全文]" title="Lilian Weng's Blog (Lil'Log) [C1|全文]" xmlUrl="https://lilianweng.github.io/index.xml" htmlUrl="https://lilianweng.github.io" />
+      <outline type="rss" text="Andrej Karpathy Blog [B2-C1|全文]" title="Andrej Karpathy Blog [B2-C1|全文]" xmlUrl="https://karpathy.github.io/feed.xml" htmlUrl="https://karpathy.github.io" />
+      <outline type="rss" text="Jay Alammar's Blog [B2|全文]" title="Jay Alammar's Blog [B2|全文]" xmlUrl="https://jalammar.github.io/feed.xml" htmlUrl="https://jalammar.github.io" />
+      <outline type="rss" text="Ahead of AI (Sebastian Raschka) [B2-C1|部分全文]" title="Ahead of AI (Sebastian Raschka) [B2-C1|部分全文]" xmlUrl="https://magazine.sebastianraschka.com/feed" htmlUrl="https://magazine.sebastianraschka.com" />
+      <outline type="rss" text="One Useful Thing (Ethan Mollick) [B2|全文]" title="One Useful Thing (Ethan Mollick) [B2|全文]" xmlUrl="https://www.oneusefulthing.org/feed" htmlUrl="https://www.oneusefulthing.org" />
+      <outline type="rss" text="Import AI (Jack Clark) [C1|全文]" title="Import AI (Jack Clark) [C1|全文]" xmlUrl="https://importai.substack.com/feed" htmlUrl="https://importai.substack.com" />
+      <outline type="rss" text="BAIR Blog (UC Berkeley) [C1|全文]" title="BAIR Blog (UC Berkeley) [C1|全文]" xmlUrl="https://bair.berkeley.edu/blog/feed.xml" htmlUrl="https://bair.berkeley.edu/blog/" />
+      <outline type="rss" text="arXiv cs.AI [C2|摘要]" title="arXiv cs.AI [C2|摘要]" xmlUrl="https://rss.arxiv.org/rss/cs.AI" htmlUrl="https://arxiv.org/list/cs.AI/recent" />
+    </outline>
+    <outline text="5. 编程与软件工程 (Programming &amp; Engineering)" title="5. 编程与软件工程 (Programming &amp; Engineering)">
+      <outline type="rss" text="GitHub Blog [B2|全文]" title="GitHub Blog [B2|全文]" xmlUrl="https://github.blog/feed/" htmlUrl="https://github.blog" />
+      <outline type="rss" text="Cloudflare Blog [B2-C1|全文]" title="Cloudflare Blog [B2-C1|全文]" xmlUrl="https://blog.cloudflare.com/rss/" htmlUrl="https://blog.cloudflare.com" />
+      <outline type="rss" text="Netflix TechBlog [B2-C1|全文]" title="Netflix TechBlog [B2-C1|全文]" xmlUrl="https://netflixtechblog.com/feed" htmlUrl="https://netflixtechblog.com" />
+      <outline type="rss" text="Stripe Blog [B2-C1|摘要]" title="Stripe Blog [B2-C1|摘要]" xmlUrl="https://stripe.com/blog/feed.rss" htmlUrl="https://stripe.com/blog" />
+      <outline type="rss" text="Martin Fowler [B2-C1|全文]" title="Martin Fowler [B2-C1|全文]" xmlUrl="https://martinfowler.com/feed.atom" htmlUrl="https://martinfowler.com" />
+      <outline type="rss" text="The Pragmatic Engineer [B2|部分全文]" title="The Pragmatic Engineer [B2|部分全文]" xmlUrl="https://blog.pragmaticengineer.com/rss/" htmlUrl="https://blog.pragmaticengineer.com" />
+      <outline type="rss" text="Julia Evans (jvns.ca) [B1-B2|全文]" title="Julia Evans (jvns.ca) [B1-B2|全文]" xmlUrl="https://jvns.ca/atom.xml" htmlUrl="https://jvns.ca" />
+      <outline type="rss" text="Overreacted (Dan Abramov) [B2|全文]" title="Overreacted (Dan Abramov) [B2|全文]" xmlUrl="https://overreacted.io/rss.xml" htmlUrl="https://overreacted.io" />
+      <outline type="rss" text="CSS-Tricks [B1-B2|摘要]" title="CSS-Tricks [B1-B2|摘要]" xmlUrl="https://css-tricks.com/feed/" htmlUrl="https://css-tricks.com" />
+      <outline type="rss" text="Smashing Magazine [B2|摘要]" title="Smashing Magazine [B2|摘要]" xmlUrl="https://www.smashingmagazine.com/feed/" htmlUrl="https://www.smashingmagazine.com" />
+      <outline type="rss" text="Josh W. Comeau [B1-B2|摘要]" title="Josh W. Comeau [B1-B2|摘要]" xmlUrl="https://www.joshwcomeau.com/rss.xml" htmlUrl="https://www.joshwcomeau.com" />
+      <outline type="rss" text="Lobste.rs [B2-C1|链接聚合]" title="Lobste.rs [B2-C1|链接聚合]" xmlUrl="https://lobste.rs/rss" htmlUrl="https://lobste.rs" />
+      <outline type="rss" text="LWN.net [C1|摘要]" title="LWN.net [C1|摘要]" xmlUrl="https://lwn.net/headlines/rss" htmlUrl="https://lwn.net" />
+      <outline type="rss" text="AWS News Blog [B2|全文]" title="AWS News Blog [B2|全文]" xmlUrl="https://aws.amazon.com/blogs/aws/feed/" htmlUrl="https://aws.amazon.com/blogs/aws/" />
+      <outline type="rss" text="Stack Overflow Blog [B2|摘要]" title="Stack Overflow Blog [B2|摘要]" xmlUrl="https://stackoverflow.blog/feed/" htmlUrl="https://stackoverflow.blog" />
+      <outline type="rss" text="Krebs on Security [B2-C1|全文]" title="Krebs on Security [B2-C1|全文]" xmlUrl="https://krebsonsecurity.com/feed/" htmlUrl="https://krebsonsecurity.com" />
+      <outline type="rss" text="Schneier on Security [B2-C1|全文]" title="Schneier on Security [B2-C1|全文]" xmlUrl="https://www.schneier.com/feed/atom/" htmlUrl="https://www.schneier.com" />
+    </outline>
+    <outline text="6. 科学与自然 (Science &amp; Nature)" title="6. 科学与自然 (Science &amp; Nature)">
+      <outline type="rss" text="Nature - News &amp; Comment [C1-C2|摘要]" title="Nature - News &amp; Comment [C1-C2|摘要]" xmlUrl="https://www.nature.com/nature.rss" htmlUrl="https://www.nature.com" />
+      <outline type="rss" text="ScienceDaily - Top Science [B2|摘要]" title="ScienceDaily - Top Science [B2|摘要]" xmlUrl="https://www.sciencedaily.com/rss/top/science.xml" htmlUrl="https://www.sciencedaily.com" />
+      <outline type="rss" text="Quanta Magazine [C1|全文]" title="Quanta Magazine [C1|全文]" xmlUrl="https://api.quantamagazine.org/feed/" htmlUrl="https://www.quantamagazine.org" />
+      <outline type="rss" text="Scientific American [B2-C1|摘要]" title="Scientific American [B2-C1|摘要]" xmlUrl="http://rss.sciam.com/ScientificAmerican-Global" htmlUrl="https://www.scientificamerican.com" />
+      <outline type="rss" text="New Scientist [B2|摘要]" title="New Scientist [B2|摘要]" xmlUrl="https://www.newscientist.com/feed/home/" htmlUrl="https://www.newscientist.com" />
+      <outline type="rss" text="NASA Breaking News [B2|摘要]" title="NASA Breaking News [B2|摘要]" xmlUrl="https://www.nasa.gov/rss/dyn/breaking_news.rss" htmlUrl="https://www.nasa.gov" />
+      <outline type="rss" text="Phys.org [B2-C1|摘要]" title="Phys.org [B2-C1|摘要]" xmlUrl="https://phys.org/rss-feed/" htmlUrl="https://phys.org" />
+      <outline type="rss" text="Live Science [B1-B2|摘要]" title="Live Science [B1-B2|摘要]" xmlUrl="https://www.livescience.com/feeds/all" htmlUrl="https://www.livescience.com" />
+      <outline type="rss" text="Smithsonian Magazine [B2-C1|摘要]" title="Smithsonian Magazine [B2-C1|摘要]" xmlUrl="https://www.smithsonianmag.com/rss/latest_articles/" htmlUrl="https://www.smithsonianmag.com" />
+      <outline type="rss" text="BBC News - Science &amp; Environment [B1-B2|摘要]" title="BBC News - Science &amp; Environment [B1-B2|摘要]" xmlUrl="https://feeds.bbci.co.uk/news/science_and_environment/rss.xml" htmlUrl="https://www.bbc.com/news/science_and_environment" />
+      <outline type="rss" text="Space.com [B1-B2|摘要]" title="Space.com [B1-B2|摘要]" xmlUrl="https://www.space.com/feeds/all" htmlUrl="https://www.space.com" />
+      <outline type="rss" text="Wait But Why [B2|全文]" title="Wait But Why [B2|全文]" xmlUrl="https://waitbutwhy.com/feed" htmlUrl="https://waitbutwhy.com" />
+    </outline>
+    <outline text="7. 文化、思想与深度长文 (Culture, Essays &amp; Longform)" title="7. 文化、思想与深度长文 (Culture, Essays &amp; Longform)">
+      <outline type="rss" text="The Atlantic [C1-C2|摘要]" title="The Atlantic [C1-C2|摘要]" xmlUrl="https://www.theatlantic.com/feed/all/" htmlUrl="https://www.theatlantic.com" />
+      <outline type="rss" text="The New Yorker - Everything [C2|摘要]" title="The New Yorker - Everything [C2|摘要]" xmlUrl="https://www.newyorker.com/feed/everything" htmlUrl="https://www.newyorker.com" />
+      <outline type="rss" text="Aeon Essays [C1-C2|摘要]" title="Aeon Essays [C1-C2|摘要]" xmlUrl="https://aeon.co/feed.rss" htmlUrl="https://aeon.co" />
+      <outline type="rss" text="Psyche [B2-C1|摘要]" title="Psyche [B2-C1|摘要]" xmlUrl="https://psyche.co/feed" htmlUrl="https://psyche.co" />
+      <outline type="rss" text="The Marginalian (Brain Pickings) [C1|全文]" title="The Marginalian (Brain Pickings) [C1|全文]" xmlUrl="https://www.themarginalian.org/feed/" htmlUrl="https://www.themarginalian.org" />
+      <outline type="rss" text="Longreads [B2-C1|摘要]" title="Longreads [B2-C1|摘要]" xmlUrl="https://longreads.com/feed/" htmlUrl="https://longreads.com" />
+      <outline type="rss" text="The Guardian - The Long Read [C1|部分全文]" title="The Guardian - The Long Read [C1|部分全文]" xmlUrl="https://www.theguardian.com/news/series/the-long-read/rss" htmlUrl="https://www.theguardian.com/news/series/the-long-read" />
+      <outline type="rss" text="Nautilus [C1|摘要]" title="Nautilus [C1|摘要]" xmlUrl="https://nautil.us/feed/" htmlUrl="https://nautil.us" />
+      <outline type="rss" text="Open Culture [B2|全文]" title="Open Culture [B2|全文]" xmlUrl="https://www.openculture.com/feed" htmlUrl="https://www.openculture.com" />
+      <outline type="rss" text="The Paris Review [C1-C2|摘要]" title="The Paris Review [C1-C2|摘要]" xmlUrl="https://www.theparisreview.org/feed/" htmlUrl="https://www.theparisreview.org" />
+      <outline type="rss" text="Literary Hub (Lit Hub) [B2-C1|摘要]" title="Literary Hub (Lit Hub) [B2-C1|摘要]" xmlUrl="https://lithub.com/feed/" htmlUrl="https://lithub.com" />
+      <outline type="rss" text="Astral Codex Ten (Scott Alexander) [C1-C2|全文]" title="Astral Codex Ten (Scott Alexander) [C1-C2|全文]" xmlUrl="https://www.astralcodexten.com/feed" htmlUrl="https://www.astralcodexten.com" />
+      <outline type="rss" text="Works in Progress [C1|摘要]" title="Works in Progress [C1|摘要]" xmlUrl="https://worksinprogress.co/feed/" htmlUrl="https://worksinprogress.co" />
+      <outline type="rss" text="Atlas Obscura [B2|摘要]" title="Atlas Obscura [B2|摘要]" xmlUrl="https://www.atlasobscura.com/feeds/latest" htmlUrl="https://www.atlasobscura.com" />
+      <outline type="rss" text="Kottke.org [B2|全文]" title="Kottke.org [B2|全文]" xmlUrl="https://feeds.kottke.org/main" htmlUrl="https://kottke.org" />
+      <outline type="rss" text="Slate [B2-C1|摘要]" title="Slate [B2-C1|摘要]" xmlUrl="https://slate.com/feeds/all.rss" htmlUrl="https://slate.com" />
+    </outline>
+    <outline text="8. 设计、产品与创意 (Design &amp; Product)" title="8. 设计、产品与创意 (Design &amp; Product)">
+      <outline type="rss" text="Nielsen Norman Group (NN/g) [B2|全文]" title="Nielsen Norman Group (NN/g) [B2|全文]" xmlUrl="https://www.nngroup.com/feed/rss/" htmlUrl="https://www.nngroup.com" />
+      <outline type="rss" text="UX Collective [B2|全文]" title="UX Collective [B2|全文]" xmlUrl="https://uxdesign.cc/feed" htmlUrl="https://uxdesign.cc" />
+      <outline type="rss" text="It's Nice That [B1-B2|摘要]" title="It's Nice That [B1-B2|摘要]" xmlUrl="https://www.itsnicethat.com/rss" htmlUrl="https://www.itsnicethat.com" />
+      <outline type="rss" text="Colossal [B1-B2|全文]" title="Colossal [B1-B2|全文]" xmlUrl="https://www.thisiscolossal.com/feed/" htmlUrl="https://www.thisiscolossal.com" />
+      <outline type="rss" text="Dezeen [B2|摘要]" title="Dezeen [B2|摘要]" xmlUrl="https://www.dezeen.com/feed/" htmlUrl="https://www.dezeen.com" />
+      <outline type="rss" text="Designboom [B1-B2|摘要]" title="Designboom [B1-B2|摘要]" xmlUrl="https://www.designboom.com/feed/" htmlUrl="https://www.designboom.com" />
+      <outline type="rss" text="A List Apart [B2-C1|摘要]" title="A List Apart [B2-C1|摘要]" xmlUrl="https://alistapart.com/main/feed/" htmlUrl="https://alistapart.com" />
+      <outline type="rss" text="Lenny's Newsletter [B2|部分全文]" title="Lenny's Newsletter [B2|部分全文]" xmlUrl="https://www.lennysnewsletter.com/feed" htmlUrl="https://www.lennysnewsletter.com" />
+      <outline type="rss" text="Creative Bloq [B1-B2|摘要]" title="Creative Bloq [B1-B2|摘要]" xmlUrl="https://www.creativebloq.com/feeds/all" htmlUrl="https://www.creativebloq.com" />
+    </outline>
+    <outline text="9. 英语学习与分级阅读 (English Learning &amp; ESL)" title="9. 英语学习与分级阅读 (English Learning &amp; ESL)">
+      <outline type="rss" text="VOA Learning English [A2-B1|摘要]" title="VOA Learning English [A2-B1|摘要]" xmlUrl="https://learningenglish.voanews.com/api/zkm-qem_ti" htmlUrl="https://learningenglish.voanews.com" />
+      <outline type="rss" text="Breaking News English [A2-B2|摘要]" title="Breaking News English [A2-B2|摘要]" xmlUrl="https://breakingnewsenglish.com/rss.xml" htmlUrl="https://breakingnewsenglish.com" />
+      <outline type="rss" text="BBC 6 Minute English [B1|音频+简介]" title="BBC 6 Minute English [B1|音频+简介]" xmlUrl="https://podcasts.files.bbci.co.uk/p02pc9tn.rss" htmlUrl="https://www.bbc.co.uk/learningenglish/english/features/6-minute-english" />
+      <outline type="rss" text="BBC The English We Speak [B1-B2|音频+简介]" title="BBC The English We Speak [B1-B2|音频+简介]" xmlUrl="https://podcasts.files.bbci.co.uk/p02pc9zn.rss" htmlUrl="https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak" />
+      <outline type="rss" text="Merriam-Webster - Word of the Day [B2-C1|全文]" title="Merriam-Webster - Word of the Day [B2-C1|全文]" xmlUrl="https://www.merriam-webster.com/wotd/feed/rss2" htmlUrl="https://www.merriam-webster.com/word-of-the-day" />
+      <outline type="rss" text="Dictionary.com - Word of the Day [B2|全文]" title="Dictionary.com - Word of the Day [B2|全文]" xmlUrl="https://www.dictionary.com/e/word-of-the-day/feed/" htmlUrl="https://www.dictionary.com/e/word-of-the-day/" />
+      <outline type="rss" text="Grammar Girl [B1-B2|音频+简介]" title="Grammar Girl [B1-B2|音频+简介]" xmlUrl="https://feeds.simplecast.com/x_g23254" htmlUrl="https://www.quickanddirtytips.com/grammar-girl" />
+      <outline type="rss" text="TED Talks Daily [B2|音频+简介]" title="TED Talks Daily [B2|音频+简介]" xmlUrl="https://feeds.feedburner.com/TEDTalks_audio" htmlUrl="https://www.ted.com/talks" />
+      <outline type="rss" text="Simple English Wikipedia - Featured [A2-B1|全文]" title="Simple English Wikipedia - Featured [A2-B1|全文]" xmlUrl="https://simple.wikipedia.org/w/api.php?action=featuredfeed&amp;feed=featured&amp;feedformat=atom" htmlUrl="https://simple.wikipedia.org" />
+    </outline>
+    <outline text="10. 个人成长、效率与心理 (Productivity &amp; Self-Improvement)" title="10. 个人成长、效率与心理 (Productivity &amp; Self-Improvement)">
+      <outline type="rss" text="Farnam Street (fs.blog) [B2|部分全文]" title="Farnam Street (fs.blog) [B2|部分全文]" xmlUrl="https://fs.blog/feed/" htmlUrl="https://fs.blog" />
+      <outline type="rss" text="James Clear [B1-B2|全文]" title="James Clear [B1-B2|全文]" xmlUrl="https://jamesclear.com/feed" htmlUrl="https://jamesclear.com" />
+      <outline type="rss" text="Mark Manson [B1-B2|摘要]" title="Mark Manson [B1-B2|摘要]" xmlUrl="https://markmanson.net/feed" htmlUrl="https://markmanson.net" />
+      <outline type="rss" text="Cal Newport [B2|全文]" title="Cal Newport [B2|全文]" xmlUrl="https://calnewport.com/blog/feed/" htmlUrl="https://calnewport.com" />
+      <outline type="rss" text="Seth Godin's Blog [B1-B2|全文]" title="Seth Godin's Blog [B1-B2|全文]" xmlUrl="https://seths.blog/feed/" htmlUrl="https://seths.blog" />
+      <outline type="rss" text="Derek Sivers [B1-B2|全文]" title="Derek Sivers [B1-B2|全文]" xmlUrl="https://sive.rs/en.atom" htmlUrl="https://sive.rs" />
+      <outline type="rss" text="Zen Habits (Leo Babauta) [B1|全文]" title="Zen Habits (Leo Babauta) [B1|全文]" xmlUrl="https://zenhabits.net/feed/" htmlUrl="https://zenhabits.net" />
+      <outline type="rss" text="Lifehacker [B1-B2|摘要]" title="Lifehacker [B1-B2|摘要]" xmlUrl="https://lifehacker.com/feed/rss" htmlUrl="https://lifehacker.com" />
+      <outline type="rss" text="Ness Labs [B2|全文]" title="Ness Labs [B2|全文]" xmlUrl="https://nesslabs.com/feed" htmlUrl="https://nesslabs.com" />
+      <outline type="rss" text="Psychology Today [B2|摘要]" title="Psychology Today [B2|摘要]" xmlUrl="https://www.psychologytoday.com/intl/front/feed" htmlUrl="https://www.psychologytoday.com" />
+      <outline type="rss" text="Scott H. Young [B2|全文]" title="Scott H. Young [B2|全文]" xmlUrl="https://www.scotthyoung.com/blog/feed/" htmlUrl="https://www.scotthyoung.com/blog/" />
+      <outline type="rss" text="Tim Ferriss Blog [B2|摘要]" title="Tim Ferriss Blog [B2|摘要]" xmlUrl="https://tim.blog/feed/" htmlUrl="https://tim.blog" />
+    </outline>
+    <outline text="11. 娱乐、影视、游戏与体育 (Entertainment, Gaming &amp; Sports)" title="11. 娱乐、影视、游戏与体育 (Entertainment, Gaming &amp; Sports)">
+      <outline type="rss" text="IGN - All [B1-B2|摘要]" title="IGN - All [B1-B2|摘要]" xmlUrl="https://feeds.feedburner.com/ign/all" htmlUrl="https://www.ign.com" />
+      <outline type="rss" text="Polygon [B1-B2|全文]" title="Polygon [B1-B2|全文]" xmlUrl="https://www.polygon.com/rss/index.xml" htmlUrl="https://www.polygon.com" />
+      <outline type="rss" text="PC Gamer [B1-B2|摘要]" title="PC Gamer [B1-B2|摘要]" xmlUrl="https://www.pcgamer.com/rss/" htmlUrl="https://www.pcgamer.com" />
+      <outline type="rss" text="Variety [B2|摘要]" title="Variety [B2|摘要]" xmlUrl="https://variety.com/feed/" htmlUrl="https://variety.com" />
+      <outline type="rss" text="The Hollywood Reporter [B2|摘要]" title="The Hollywood Reporter [B2|摘要]" xmlUrl="https://www.hollywoodreporter.com/feed/" htmlUrl="https://www.hollywoodreporter.com" />
+      <outline type="rss" text="Pitchfork - Album Reviews [B2-C1|摘要]" title="Pitchfork - Album Reviews [B2-C1|摘要]" xmlUrl="https://pitchfork.com/feed/feed-album-reviews/rss" htmlUrl="https://pitchfork.com" />
+      <outline type="rss" text="ESPN - Top Headlines [B1-B2|摘要]" title="ESPN - Top Headlines [B1-B2|摘要]" xmlUrl="https://www.espn.com/espn/rss/news" htmlUrl="https://www.espn.com" />
+      <outline type="rss" text="BBC Sport [B1-B2|摘要]" title="BBC Sport [B1-B2|摘要]" xmlUrl="https://feeds.bbci.co.uk/sport/rss.xml" htmlUrl="https://www.bbc.com/sport" />
+      <outline type="rss" text="xkcd [B1-B2|全文]" title="xkcd [B1-B2|全文]" xmlUrl="https://xkcd.com/atom.xml" htmlUrl="https://xkcd.com" />
+    </outline>
+    <outline text="12. 生活方式、健康与美食 (Lifestyle, Health &amp; Food)" title="12. 生活方式、健康与美食 (Lifestyle, Health &amp; Food)">
+      <outline type="rss" text="Harvard Health Blog [B2|摘要]" title="Harvard Health Blog [B2|摘要]" xmlUrl="https://www.health.harvard.edu/blog/feed" htmlUrl="https://www.health.harvard.edu/blog" />
+      <outline type="rss" text="STAT News [C1|摘要]" title="STAT News [C1|摘要]" xmlUrl="https://www.statnews.com/feed/" htmlUrl="https://www.statnews.com" />
+      <outline type="rss" text="Serious Eats [B1-B2|摘要]" title="Serious Eats [B1-B2|摘要]" xmlUrl="https://feeds.feedburner.com/seriouseatsfeaturesvideos" htmlUrl="https://www.seriouseats.com" />
+      <outline type="rss" text="Minimalist Baker [A2-B1|摘要]" title="Minimalist Baker [A2-B1|摘要]" xmlUrl="https://minimalistbaker.com/feed/" htmlUrl="https://minimalistbaker.com" />
+      <outline type="rss" text="Wirecutter (NYT) [B2|摘要]" title="Wirecutter (NYT) [B2|摘要]" xmlUrl="https://www.nytimes.com/wirecutter/feed/" htmlUrl="https://www.nytimes.com/wirecutter/" />
+      <outline type="rss" text="Lonely Planet [B1-B2|摘要]" title="Lonely Planet [B1-B2|摘要]" xmlUrl="https://www.lonelyplanet.com/news/feed" htmlUrl="https://www.lonelyplanet.com" />
+      <outline type="rss" text="Nomadic Matt [B1|摘要]" title="Nomadic Matt [B1|摘要]" xmlUrl="https://www.nomadicmatt.com/feed/" htmlUrl="https://www.nomadicmatt.com" />
+      <outline type="rss" text="National Geographic [B2|摘要]" title="National Geographic [B2|摘要]" xmlUrl="https://www.nationalgeographic.com/content/natgeo/en_us/index.rss" htmlUrl="https://www.nationalgeographic.com" />
+    </outline>
+    <outline text="13. 优质英语播客 RSS (English Podcasts)" title="13. 优质英语播客 RSS (English Podcasts)">
+      <outline type="rss" text="The Daily (NYT) [B2-C1|音频+简介]" title="The Daily (NYT) [B2-C1|音频+简介]" xmlUrl="https://feeds.simplecast.com/54nAGcIl" htmlUrl="https://www.nytimes.com/column/the-daily" />
+      <outline type="rss" text="Planet Money (NPR) [B2|音频+简介]" title="Planet Money (NPR) [B2|音频+简介]" xmlUrl="https://feeds.npr.org/510289/podcast.xml" htmlUrl="https://www.npr.org/podcasts/510289/planet-money" />
+      <outline type="rss" text="Hard Fork (NYT) [B2|音频+简介]" title="Hard Fork (NYT) [B2|音频+简介]" xmlUrl="https://feeds.simplecast.com/l2i9YnTd" htmlUrl="https://www.nytimes.com/column/hard-fork" />
+      <outline type="rss" text="Lex Fridman Podcast [B2-C1|音频+简介]" title="Lex Fridman Podcast [B2-C1|音频+简介]" xmlUrl="https://lexfridman.com/feed/podcast/" htmlUrl="https://lexfridman.com/podcast/" />
+      <outline type="rss" text="99% Invisible [B2|音频+简介]" title="99% Invisible [B2|音频+简介]" xmlUrl="https://feeds.simplecast.com/BqbsxVfO" htmlUrl="https://99percentinvisible.org" />
+      <outline type="rss" text="This American Life [B2-C1|音频+简介]" title="This American Life [B2-C1|音频+简介]" xmlUrl="https://www.thisamericanlife.org/podcast/rss.xml" htmlUrl="https://www.thisamericanlife.org" />
+      <outline type="rss" text="Huberman Lab [B2-C1|音频+简介]" title="Huberman Lab [B2-C1|音频+简介]" xmlUrl="https://feeds.megaphone.fm/hubermanlab" htmlUrl="https://www.hubermanlab.com" />
+      <outline type="rss" text="Acquired [C1|音频+简介]" title="Acquired [C1|音频+简介]" xmlUrl="https://feeds.transistor.fm/acquired" htmlUrl="https://www.acquired.fm" />
+      <outline type="rss" text="BBC Global News Podcast [B2|音频+简介]" title="BBC Global News Podcast [B2|音频+简介]" xmlUrl="https://podcasts.files.bbci.co.uk/p02nq0gn.rss" htmlUrl="https://www.bbc.co.uk/programmes/p02nq0gn" />
+    </outline>
+  </body>
+</opml>
